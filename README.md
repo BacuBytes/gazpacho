@@ -7,3 +7,7 @@ Recipe for gazpacho
 * Peppers
 * Cucumbers
 * Onions
+
+### Directions
+
+chop chop smush
